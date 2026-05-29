@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quote Generator</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a; /* dark navy */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+  
+    main {
+      background: #1e293b; 
+      padding: 30px;
+      border-radius: 12px;
+      width: 320px;
+      text-align: center;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    }
+  
+    h1 {
+      font-size: 20px;
+      margin-bottom: 20px;
+      color: #f8fafc;
+    }
+  
+    #quote {
+      font-size: 16px;
+      margin-bottom: 10px;
+      color: #e2e8f0;
+    }
+  
+    #author {
+      font-size: 14px;
+      color: #94a3b8;
+      margin-bottom: 20px;
+    }
+  
+    button {
+      padding: 10px 15px;
+      border: none;
+      border-radius: 8px;
+      background: #8b5cf6; 
+      color: white;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+  
+    button:hover {
+      background: #7c3aed;
+    }
+  
+    button:disabled {
+      background: #475569;
+      cursor: not-allowed;
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <h1>Random Quote Generator</h1>
+
+    <p id="quote">Click the button to get a quote</p>
+    <p id="author"></p>
+
+    <button id="btn">Get Quote</button>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
